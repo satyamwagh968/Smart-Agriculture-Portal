@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local environments and test caches
+.venv/
+venv/
+.pytest_cache/
+
+# Local application data
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated test output
+krishi_result.txt
