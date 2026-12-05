@@ -1,4 +1,5 @@
 # krishisetu
+https://smart-agriculture-app-57qttpldryc29qmz3xzwfw.streamlit.app/
 
 Run with `streamlit run app.py`.
 
